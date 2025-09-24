@@ -1,0 +1,21 @@
+{
+  "model_settings": {
+    "default_model": "gpt-3.5-turbo",
+    "embedding_model": "text-embedding-ada-002",
+    "max_tokens": 1000,
+    "temperature": 0.7
+  },
+  "data_settings": {
+    "default_data_format": "json",
+    "supported_formats": ["csv", "json", "txt"],
+    "preprocessing_options": {
+      "lowercase": true,
+      "remove_punctuation": false,
+      "remove_stopwords": false
+    }
+  },
+  "api_settings": {
+    "timeout": 30,
+    "retry_attempts": 3
+  }
+}
